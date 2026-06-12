@@ -1,0 +1,174 @@
+2026-05-11 11:04:14,511 - INFO - Found 10 images.
+2026-05-11 11:04:14,511 - INFO - [1/10] Processing: CN0001-25_V0_t1_mprage_SAG_p2_iso_20250109142230_5_job1776199_archive.nii.gz
+2026-05-11 11:04:14,512 - INFO - Reading image: CN0001-25_V0_t1_mprage_SAG_p2_iso_20250109142230_5_job1776199_archive.nii.gz
+2026-05-11 11:04:14,641 - INFO - Running brain extraction...
+2026-05-11 11:04:26,624 - ERROR - Failed processing CN0001-25_V0_t1_mprage_SAG_p2_iso_20250109142230_5_job1776199_archive.nii.gz: Input label values must be representable as uint32.
+Traceback (most recent call last):
+  File "D:\MONAI\Modelos Actualizados\Intracraneal Volume\tiv_estimation.py", line 183, in estimate_tiv
+    etiv_df = ants.label_stats(t1, seg)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MONAI\Modelos Actualizados\Intracraneal Volume\.venv\Lib\site-packages\ants\label\label_stats.py", line 43, in label_stats
+    raise ValueError('Input label values must be representable as uint32.')
+ValueError: Input label values must be representable as uint32.
+2026-05-11 11:04:26,628 - INFO - [2/10] Processing: CN0002-24_t0_3D_MPRAGE_T1_20240111085013_201_job1647086_archive.nii.gz
+2026-05-11 11:04:26,628 - INFO - Reading image: CN0002-24_t0_3D_MPRAGE_T1_20240111085013_201_job1647086_archive.nii.gz
+2026-05-11 11:04:26,760 - INFO - Running brain extraction...
+2026-05-11 11:04:29,043 - ERROR - Failed processing CN0002-24_t0_3D_MPRAGE_T1_20240111085013_201_job1647086_archive.nii.gz: Input label values must be representable as uint32.
+Traceback (most recent call last):
+  File "D:\MONAI\Modelos Actualizados\Intracraneal Volume\tiv_estimation.py", line 183, in estimate_tiv
+    etiv_df = ants.label_stats(t1, seg)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MONAI\Modelos Actualizados\Intracraneal Volume\.venv\Lib\site-packages\ants\label\label_stats.py", line 43, in label_stats
+    raise ValueError('Input label values must be representable as uint32.')
+ValueError: Input label values must be representable as uint32.
+2026-05-11 11:04:29,046 - INFO - [3/10] Processing: CN0002-25_V1_t1_mprage_SAG_p2_iso_20250109151108_5_job1776204_archive.nii.gz
+2026-05-11 11:04:29,046 - INFO - Reading image: CN0002-25_V1_t1_mprage_SAG_p2_iso_20250109151108_5_job1776204_archive.nii.gz
+2026-05-11 11:04:29,179 - INFO - Running brain extraction...
+2026-05-11 11:04:31,461 - ERROR - Failed processing CN0002-25_V1_t1_mprage_SAG_p2_iso_20250109151108_5_job1776204_archive.nii.gz: Input label values must be representable as uint32.
+Traceback (most recent call last):
+  File "D:\MONAI\Modelos Actualizados\Intracraneal Volume\tiv_estimation.py", line 183, in estimate_tiv
+    etiv_df = ants.label_stats(t1, seg)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MONAI\Modelos Actualizados\Intracraneal Volume\.venv\Lib\site-packages\ants\label\label_stats.py", line 43, in label_stats
+    raise ValueError('Input label values must be representable as uint32.')
+ValueError: Input label values must be representable as uint32.
+2026-05-11 11:04:31,464 - INFO - [4/10] Processing: CN0003-25_V1_t1_mprage_SAG_p2_iso_20250109155711_5_job1776205_archive.nii.gz
+2026-05-11 11:04:31,629 - INFO - Reading image: CN0003-25_V1_t1_mprage_SAG_p2_iso_20250109155711_5_job1776205_archive.nii.gz
+2026-05-11 11:04:31,759 - INFO - Running brain extraction...
+2026-05-11 11:04:33,996 - ERROR - Failed processing CN0003-25_V1_t1_mprage_SAG_p2_iso_20250109155711_5_job1776205_archive.nii.gz: Input label values must be representable as uint32.
+Traceback (most recent call last):
+  File "D:\MONAI\Modelos Actualizados\Intracraneal Volume\tiv_estimation.py", line 183, in estimate_tiv
+    etiv_df = ants.label_stats(t1, seg)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MONAI\Modelos Actualizados\Intracraneal Volume\.venv\Lib\site-packages\ants\label\label_stats.py", line 43, in label_stats
+    raise ValueError('Input label values must be representable as uint32.')
+ValueError: Input label values must be representable as uint32.
+2026-05-11 11:04:33,998 - INFO - [5/10] Processing: CN0005-24_t0_3D_MPRAGE_T1_20240118101321_301_job1649586_archive.nii.gz
+2026-05-11 11:04:34,000 - INFO - Reading image: CN0005-24_t0_3D_MPRAGE_T1_20240118101321_301_job1649586_archive.nii.gz
+2026-05-11 11:04:34,123 - INFO - Running brain extraction...
+2026-05-11 11:04:36,353 - ERROR - Failed processing CN0005-24_t0_3D_MPRAGE_T1_20240118101321_301_job1649586_archive.nii.gz: Input label values must be representable as uint32.
+Traceback (most recent call last):
+  File "D:\MONAI\Modelos Actualizados\Intracraneal Volume\tiv_estimation.py", line 183, in estimate_tiv
+    etiv_df = ants.label_stats(t1, seg)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MONAI\Modelos Actualizados\Intracraneal Volume\.venv\Lib\site-packages\ants\label\label_stats.py", line 43, in label_stats
+    raise ValueError('Input label values must be representable as uint32.')
+ValueError: Input label values must be representable as uint32.
+2026-05-11 11:04:36,356 - INFO - [6/10] Processing: CN0005-25_V0_t1_mprage_SAG_p2_iso_20250114160355_5_job1776744_archive.nii.gz
+2026-05-11 11:04:36,357 - INFO - Reading image: CN0005-25_V0_t1_mprage_SAG_p2_iso_20250114160355_5_job1776744_archive.nii.gz
+2026-05-11 11:04:36,488 - INFO - Running brain extraction...
+2026-05-11 11:04:38,730 - ERROR - Failed processing CN0005-25_V0_t1_mprage_SAG_p2_iso_20250114160355_5_job1776744_archive.nii.gz: Input label values must be representable as uint32.
+Traceback (most recent call last):
+  File "D:\MONAI\Modelos Actualizados\Intracraneal Volume\tiv_estimation.py", line 183, in estimate_tiv
+    etiv_df = ants.label_stats(t1, seg)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MONAI\Modelos Actualizados\Intracraneal Volume\.venv\Lib\site-packages\ants\label\label_stats.py", line 43, in label_stats
+    raise ValueError('Input label values must be representable as uint32.')
+ValueError: Input label values must be representable as uint32.
+2026-05-11 11:04:38,734 - INFO - [7/10] Processing: CN0006-24_t0_3D_MPRAGE_T1_20240118110653_201_job1648266_archive.nii.gz
+2026-05-11 11:04:38,734 - INFO - Reading image: CN0006-24_t0_3D_MPRAGE_T1_20240118110653_201_job1648266_archive.nii.gz
+2026-05-11 11:04:38,866 - INFO - Running brain extraction...
+2026-05-11 11:04:41,096 - ERROR - Failed processing CN0006-24_t0_3D_MPRAGE_T1_20240118110653_201_job1648266_archive.nii.gz: Input label values must be representable as uint32.
+Traceback (most recent call last):
+  File "D:\MONAI\Modelos Actualizados\Intracraneal Volume\tiv_estimation.py", line 183, in estimate_tiv
+    etiv_df = ants.label_stats(t1, seg)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MONAI\Modelos Actualizados\Intracraneal Volume\.venv\Lib\site-packages\ants\label\label_stats.py", line 43, in label_stats
+    raise ValueError('Input label values must be representable as uint32.')
+ValueError: Input label values must be representable as uint32.
+2026-05-11 11:04:41,099 - INFO - [8/10] Processing: CN0006-25_V0_t1_mprage_SAG_p2_iso_20250116163628_5_job1779077_archive.nii.gz
+2026-05-11 11:04:41,099 - INFO - Reading image: CN0006-25_V0_t1_mprage_SAG_p2_iso_20250116163628_5_job1779077_archive.nii.gz
+2026-05-11 11:04:41,232 - INFO - Running brain extraction...
+2026-05-11 11:04:43,469 - ERROR - Failed processing CN0006-25_V0_t1_mprage_SAG_p2_iso_20250116163628_5_job1779077_archive.nii.gz: Input label values must be representable as uint32.
+Traceback (most recent call last):
+  File "D:\MONAI\Modelos Actualizados\Intracraneal Volume\tiv_estimation.py", line 183, in estimate_tiv
+    etiv_df = ants.label_stats(t1, seg)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MONAI\Modelos Actualizados\Intracraneal Volume\.venv\Lib\site-packages\ants\label\label_stats.py", line 43, in label_stats
+    raise ValueError('Input label values must be representable as uint32.')
+ValueError: Input label values must be representable as uint32.
+2026-05-11 11:04:43,473 - INFO - [9/10] Processing: CN0007-24_t0_3D_MPRAGE_T1_20240118124056_201_job1648268_archive.nii.gz
+2026-05-11 11:04:43,473 - INFO - Reading image: CN0007-24_t0_3D_MPRAGE_T1_20240118124056_201_job1648268_archive.nii.gz
+2026-05-11 11:04:43,602 - INFO - Running brain extraction...
+2026-05-11 11:04:45,840 - ERROR - Failed processing CN0007-24_t0_3D_MPRAGE_T1_20240118124056_201_job1648268_archive.nii.gz: Input label values must be representable as uint32.
+Traceback (most recent call last):
+  File "D:\MONAI\Modelos Actualizados\Intracraneal Volume\tiv_estimation.py", line 183, in estimate_tiv
+    etiv_df = ants.label_stats(t1, seg)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MONAI\Modelos Actualizados\Intracraneal Volume\.venv\Lib\site-packages\ants\label\label_stats.py", line 43, in label_stats
+    raise ValueError('Input label values must be representable as uint32.')
+ValueError: Input label values must be representable as uint32.
+2026-05-11 11:04:45,843 - INFO - [10/10] Processing: CN0007-25_V0_t1_mprage_SAG_p2_iso_20250116171349_5_job1779080_archive.nii.gz
+2026-05-11 11:04:45,844 - INFO - Reading image: CN0007-25_V0_t1_mprage_SAG_p2_iso_20250116171349_5_job1779080_archive.nii.gz
+2026-05-11 11:04:45,975 - INFO - Running brain extraction...
+2026-05-11 11:04:48,207 - ERROR - Failed processing CN0007-25_V0_t1_mprage_SAG_p2_iso_20250116171349_5_job1779080_archive.nii.gz: Input label values must be representable as uint32.
+Traceback (most recent call last):
+  File "D:\MONAI\Modelos Actualizados\Intracraneal Volume\tiv_estimation.py", line 183, in estimate_tiv
+    etiv_df = ants.label_stats(t1, seg)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MONAI\Modelos Actualizados\Intracraneal Volume\.venv\Lib\site-packages\ants\label\label_stats.py", line 43, in label_stats
+    raise ValueError('Input label values must be representable as uint32.')
+ValueError: Input label values must be representable as uint32.
+2026-05-11 11:04:48,210 - INFO - TIV extraction completed.
+2026-05-11 11:06:45,653 - INFO - Found 10 images.
+2026-05-11 11:06:45,653 - INFO - [1/10] Processing: CN0001-25_V0_t1_mprage_SAG_p2_iso_20250109142230_5_job1776199_archive.nii.gz
+2026-05-11 11:06:45,654 - INFO - Reading image: CN0001-25_V0_t1_mprage_SAG_p2_iso_20250109142230_5_job1776199_archive.nii.gz
+2026-05-11 11:06:45,786 - INFO - Running brain extraction...
+2026-05-11 11:06:48,390 - INFO - TIV = 1795756.00 mm³
+2026-05-11 11:06:48,409 - INFO - CSV written to: segm_dir\CN0001-25_V0_t1_mprage_SAG_p2_iso_20250109142230_5_job1776199_archive\CN0001-25_V0_t1_mprage_SAG_p2_iso_20250109142230_5_job1776199_archive_tiv.csv
+2026-05-11 11:06:48,440 - INFO - Segmentation written to: segm_dir\CN0001-25_V0_t1_mprage_SAG_p2_iso_20250109142230_5_job1776199_archive\CN0001-25_V0_t1_mprage_SAG_p2_iso_20250109142230_5_job1776199_archive_tiv.nii.gz
+2026-05-11 11:06:48,440 - INFO - [2/10] Processing: CN0002-24_t0_3D_MPRAGE_T1_20240111085013_201_job1647086_archive.nii.gz
+2026-05-11 11:06:48,440 - INFO - Reading image: CN0002-24_t0_3D_MPRAGE_T1_20240111085013_201_job1647086_archive.nii.gz
+2026-05-11 11:06:48,572 - INFO - Running brain extraction...
+2026-05-11 11:06:50,992 - INFO - TIV = 1832782.00 mm³
+2026-05-11 11:06:50,995 - INFO - CSV written to: segm_dir\CN0002-24_t0_3D_MPRAGE_T1_20240111085013_201_job1647086_archive\CN0002-24_t0_3D_MPRAGE_T1_20240111085013_201_job1647086_archive_tiv.csv
+2026-05-11 11:06:51,026 - INFO - Segmentation written to: segm_dir\CN0002-24_t0_3D_MPRAGE_T1_20240111085013_201_job1647086_archive\CN0002-24_t0_3D_MPRAGE_T1_20240111085013_201_job1647086_archive_tiv.nii.gz
+2026-05-11 11:06:51,026 - INFO - [3/10] Processing: CN0002-25_V1_t1_mprage_SAG_p2_iso_20250109151108_5_job1776204_archive.nii.gz
+2026-05-11 11:06:51,026 - INFO - Reading image: CN0002-25_V1_t1_mprage_SAG_p2_iso_20250109151108_5_job1776204_archive.nii.gz
+2026-05-11 11:06:51,158 - INFO - Running brain extraction...
+2026-05-11 11:06:53,522 - INFO - TIV = 1899576.00 mm³
+2026-05-11 11:06:53,525 - INFO - CSV written to: segm_dir\CN0002-25_V1_t1_mprage_SAG_p2_iso_20250109151108_5_job1776204_archive\CN0002-25_V1_t1_mprage_SAG_p2_iso_20250109151108_5_job1776204_archive_tiv.csv
+2026-05-11 11:06:53,555 - INFO - Segmentation written to: segm_dir\CN0002-25_V1_t1_mprage_SAG_p2_iso_20250109151108_5_job1776204_archive\CN0002-25_V1_t1_mprage_SAG_p2_iso_20250109151108_5_job1776204_archive_tiv.nii.gz
+2026-05-11 11:06:53,555 - INFO - [4/10] Processing: CN0003-25_V1_t1_mprage_SAG_p2_iso_20250109155711_5_job1776205_archive.nii.gz
+2026-05-11 11:06:53,556 - INFO - Reading image: CN0003-25_V1_t1_mprage_SAG_p2_iso_20250109155711_5_job1776205_archive.nii.gz
+2026-05-11 11:06:53,682 - INFO - Running brain extraction...
+2026-05-11 11:06:56,031 - INFO - TIV = 1746480.00 mm³
+2026-05-11 11:06:56,034 - INFO - CSV written to: segm_dir\CN0003-25_V1_t1_mprage_SAG_p2_iso_20250109155711_5_job1776205_archive\CN0003-25_V1_t1_mprage_SAG_p2_iso_20250109155711_5_job1776205_archive_tiv.csv
+2026-05-11 11:06:56,064 - INFO - Segmentation written to: segm_dir\CN0003-25_V1_t1_mprage_SAG_p2_iso_20250109155711_5_job1776205_archive\CN0003-25_V1_t1_mprage_SAG_p2_iso_20250109155711_5_job1776205_archive_tiv.nii.gz
+2026-05-11 11:06:56,064 - INFO - [5/10] Processing: CN0005-24_t0_3D_MPRAGE_T1_20240118101321_301_job1649586_archive.nii.gz
+2026-05-11 11:06:56,064 - INFO - Reading image: CN0005-24_t0_3D_MPRAGE_T1_20240118101321_301_job1649586_archive.nii.gz
+2026-05-11 11:06:56,187 - INFO - Running brain extraction...
+2026-05-11 11:06:58,536 - INFO - TIV = 1690870.00 mm³
+2026-05-11 11:06:58,538 - INFO - CSV written to: segm_dir\CN0005-24_t0_3D_MPRAGE_T1_20240118101321_301_job1649586_archive\CN0005-24_t0_3D_MPRAGE_T1_20240118101321_301_job1649586_archive_tiv.csv
+2026-05-11 11:06:58,568 - INFO - Segmentation written to: segm_dir\CN0005-24_t0_3D_MPRAGE_T1_20240118101321_301_job1649586_archive\CN0005-24_t0_3D_MPRAGE_T1_20240118101321_301_job1649586_archive_tiv.nii.gz
+2026-05-11 11:06:58,568 - INFO - [6/10] Processing: CN0005-25_V0_t1_mprage_SAG_p2_iso_20250114160355_5_job1776744_archive.nii.gz
+2026-05-11 11:06:58,568 - INFO - Reading image: CN0005-25_V0_t1_mprage_SAG_p2_iso_20250114160355_5_job1776744_archive.nii.gz
+2026-05-11 11:06:58,700 - INFO - Running brain extraction...
+2026-05-11 11:07:01,054 - INFO - TIV = 1833207.00 mm³
+2026-05-11 11:07:01,057 - INFO - CSV written to: segm_dir\CN0005-25_V0_t1_mprage_SAG_p2_iso_20250114160355_5_job1776744_archive\CN0005-25_V0_t1_mprage_SAG_p2_iso_20250114160355_5_job1776744_archive_tiv.csv
+2026-05-11 11:07:01,088 - INFO - Segmentation written to: segm_dir\CN0005-25_V0_t1_mprage_SAG_p2_iso_20250114160355_5_job1776744_archive\CN0005-25_V0_t1_mprage_SAG_p2_iso_20250114160355_5_job1776744_archive_tiv.nii.gz
+2026-05-11 11:07:01,088 - INFO - [7/10] Processing: CN0006-24_t0_3D_MPRAGE_T1_20240118110653_201_job1648266_archive.nii.gz
+2026-05-11 11:07:01,088 - INFO - Reading image: CN0006-24_t0_3D_MPRAGE_T1_20240118110653_201_job1648266_archive.nii.gz
+2026-05-11 11:07:01,221 - INFO - Running brain extraction...
+2026-05-11 11:07:03,555 - INFO - TIV = 1829338.00 mm³
+2026-05-11 11:07:03,558 - INFO - CSV written to: segm_dir\CN0006-24_t0_3D_MPRAGE_T1_20240118110653_201_job1648266_archive\CN0006-24_t0_3D_MPRAGE_T1_20240118110653_201_job1648266_archive_tiv.csv
+2026-05-11 11:07:03,589 - INFO - Segmentation written to: segm_dir\CN0006-24_t0_3D_MPRAGE_T1_20240118110653_201_job1648266_archive\CN0006-24_t0_3D_MPRAGE_T1_20240118110653_201_job1648266_archive_tiv.nii.gz
+2026-05-11 11:07:03,590 - INFO - [8/10] Processing: CN0006-25_V0_t1_mprage_SAG_p2_iso_20250116163628_5_job1779077_archive.nii.gz
+2026-05-11 11:07:03,590 - INFO - Reading image: CN0006-25_V0_t1_mprage_SAG_p2_iso_20250116163628_5_job1779077_archive.nii.gz
+2026-05-11 11:07:03,723 - INFO - Running brain extraction...
+2026-05-11 11:07:06,073 - INFO - TIV = 1827171.00 mm³
+2026-05-11 11:07:06,077 - INFO - CSV written to: segm_dir\CN0006-25_V0_t1_mprage_SAG_p2_iso_20250116163628_5_job1779077_archive\CN0006-25_V0_t1_mprage_SAG_p2_iso_20250116163628_5_job1779077_archive_tiv.csv
+2026-05-11 11:07:06,107 - INFO - Segmentation written to: segm_dir\CN0006-25_V0_t1_mprage_SAG_p2_iso_20250116163628_5_job1779077_archive\CN0006-25_V0_t1_mprage_SAG_p2_iso_20250116163628_5_job1779077_archive_tiv.nii.gz
+2026-05-11 11:07:06,107 - INFO - [9/10] Processing: CN0007-24_t0_3D_MPRAGE_T1_20240118124056_201_job1648268_archive.nii.gz
+2026-05-11 11:07:06,108 - INFO - Reading image: CN0007-24_t0_3D_MPRAGE_T1_20240118124056_201_job1648268_archive.nii.gz
+2026-05-11 11:07:06,238 - INFO - Running brain extraction...
+2026-05-11 11:07:08,587 - INFO - TIV = 1835984.00 mm³
+2026-05-11 11:07:08,590 - INFO - CSV written to: segm_dir\CN0007-24_t0_3D_MPRAGE_T1_20240118124056_201_job1648268_archive\CN0007-24_t0_3D_MPRAGE_T1_20240118124056_201_job1648268_archive_tiv.csv
+2026-05-11 11:07:08,621 - INFO - Segmentation written to: segm_dir\CN0007-24_t0_3D_MPRAGE_T1_20240118124056_201_job1648268_archive\CN0007-24_t0_3D_MPRAGE_T1_20240118124056_201_job1648268_archive_tiv.nii.gz
+2026-05-11 11:07:08,621 - INFO - [10/10] Processing: CN0007-25_V0_t1_mprage_SAG_p2_iso_20250116171349_5_job1779080_archive.nii.gz
+2026-05-11 11:07:08,622 - INFO - Reading image: CN0007-25_V0_t1_mprage_SAG_p2_iso_20250116171349_5_job1779080_archive.nii.gz
+2026-05-11 11:07:08,753 - INFO - Running brain extraction...
+2026-05-11 11:07:11,205 - INFO - TIV = 1801586.00 mm³
+2026-05-11 11:07:11,207 - INFO - CSV written to: segm_dir\CN0007-25_V0_t1_mprage_SAG_p2_iso_20250116171349_5_job1779080_archive\CN0007-25_V0_t1_mprage_SAG_p2_iso_20250116171349_5_job1779080_archive_tiv.csv
+2026-05-11 11:07:11,238 - INFO - Segmentation written to: segm_dir\CN0007-25_V0_t1_mprage_SAG_p2_iso_20250116171349_5_job1779080_archive\CN0007-25_V0_t1_mprage_SAG_p2_iso_20250116171349_5_job1779080_archive_tiv.nii.gz
+2026-05-11 11:07:11,238 - INFO - TIV extraction completed.
